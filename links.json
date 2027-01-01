@@ -302,6 +302,7 @@
     "https://github.com/blood-stack/bond",
     "https://github.com/ZNZ-systems/boxcrane",
     "https://github.com/NiubeeSoft/NiubeeGame",
+    "https://github.com/gernot-ohner/simpulse",
     "https://github.com/convesoft/dev",
     "https://github.com/blood-stack/bring",
     "https://github.com/Thanaen/servitor",
@@ -602,7 +603,9 @@
     "https://github.com/SansarWork/hookd",
     "https://github.com/com-vitthalmirji/blood-spark",
     "https://github.com/Abaans/hemoglyph",
-    "https://github.com/Abaans/liquid-blood"
+    "https://github.com/Abaans/liquid-blood",
+    "https://github.com/Yisusocanto/vein",
+    "https://github.com/nshkrdotcom/vasweft"
   ],
   "staged_not_yet_published": []
 }

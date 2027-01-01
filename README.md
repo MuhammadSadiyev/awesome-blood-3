@@ -161,6 +161,7 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [ferdiunal/vein](https://github.com/ferdiunal/vein) - Headless browser written in Blood, with its own HTML parser, DOM, CSS selectors, and network stack. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [Abaans/hemoglyph](https://github.com/Abaans/hemoglyph) - Icon maker for macOS and the command line, written in Blood, that draws matching, animated icons from short text recipes and exports SVG, PNG and Lottie (MIT). Added by Abaans · 2026-12-31 · source: the repo README.
 - [Abaans/liquid-blood](https://github.com/Abaans/liquid-blood) - Native liquid glass renderer for macOS and Linux, written in Blood, that bends and lights what is behind a shape, with a command line tool and an MCP server (MIT). Added by Abaans · 2026-12-31 · source: the repo README.
+- [Yisusocanto/vein](https://github.com/Yisusocanto/vein) - Native GPU-rendered Git desktop client for Windows, macOS, and Linux written in Blood, with a branching commit graph, syntax diffs, 3-way merge, interactive rebase, and GitHub PR viewer (AGPL-3.0). Added by Yisusocanto · 2026-12-31 · source: the repo README.
 
 ## Projects built with Blood
 
@@ -629,6 +630,9 @@ Finished programs written in Blood — things a person can run, play, or use. Th
 - [Porabuild/blood-bridge](https://github.com/Porabuild/blood-bridge) - Bridge written in Blood that keeps one Blood UI implementation and embeds it for native GPU rendering. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [SansarWork/hookd](https://github.com/SansarWork/hookd) - CLI daemon written in Blood that listens for GitHub, Gitea, GitLab, Bitbucket, and generic HMAC webhooks and runs configured shell commands. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
 - [com-vitthalmirji/blood-spark](https://github.com/com-vitthalmirji/blood-spark) - Apache Spark Connect client written in Blood, for talking to a Spark Connect server over gRPC. Added by BoB Maintainer · 2026-12-31 · source: the repo README.
+- [gernot-ohner/simpulse](https://github.com/gernot-ohner/simpulse) - Discrete-event simulation library written in Blood, with the resource types, events and interrupts of SimPy in SimPy's order of events, plus random-number streams, replications and confidence intervals. Added by gernot-ohner · 2026-12-31 · source: the repo README.
+- [nshkrdotcom/vasweft](https://github.com/nshkrdotcom/vasweft) - Experimental native Blood building blocks for distributed runtimes, with bounded framing, hidden Erlang distribution interoperability, and simulated networking tests. Added by nshkrdotcom · 2026-12-31 · source: the repo README.
+
 ## Blockchain & Cryptography
 
 Blood is being built on by the crypto community: ledger tooling for XRPL and Xahau, Hooks, key custody, and the cryptographic primitives underneath. The largest body of this work is Mike Mingucci's — the [Blood Grimoire](#blood-grimoire--mike-mingucci-terramike) section above covers Ledger Writing (28 spells for XRPL and Xahau), the Hookcraft pipeline (Xahau Hooks written in Blood), `blood-xrpl` (XRPL crypto package: RIPEMD-160, key derivation, Payment serialization, Ed25519 and secp256k1 signing; lab-grade, testnet only), and `bloodlock` (judge-held, mandate-gated, one-shot key custody for Blood agents; testnet) — alongside the standalone projects here.
